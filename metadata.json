@@ -1,0 +1,6 @@
+{
+  "name": "ProdManager",
+  "description": "Production monitoring dashboard for Oerlikon Material Business team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
